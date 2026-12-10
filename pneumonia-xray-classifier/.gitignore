@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+kaggle.json
+
+# Dataset (download from Kaggle instead)
+data/chest_xray/
+data/*.zip
+
+# Generated artifacts (keep the .gitkeep placeholders)
+models/*
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Notebooks
+.ipynb_checkpoints/
+
+.vercel
