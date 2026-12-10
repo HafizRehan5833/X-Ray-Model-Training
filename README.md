@@ -10,7 +10,7 @@ A transfer learning project that classifies frontal chest X-ray images as **NORM
 
 <video src="../Screen%20Recording%202026-12-10%20141846.mp4" controls width="100%"></video>
 
-[Watch Screen Recording](../Screen%20Recording%202026-12-10%20141846.mp4)
+[Watch Screen Recording](../Screen Recording 2026-12-10 141846.mp4)
 
 ---
 
